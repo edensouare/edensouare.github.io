@@ -153,13 +153,14 @@ body {
 .about-banner .section-label { margin: 0 0 8px; }
 .speech-title {
   display: inline-flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.02em;
   max-width: 100%;
   font-family: 'Poppins', sans-serif;
-  font-size: clamp(2.4rem, 6vw, 7rem);
+  font-size: clamp(1.25rem, 9vw, 7rem);
   line-height: 1.05;
   letter-spacing: -0.06em;
+  white-space: nowrap;
   color: transparent;
   background: linear-gradient(135deg, #d9dde2 0%, #aeb5bd 50%, #c8cdd3 100%);
   background-clip: text;
@@ -429,10 +430,6 @@ body {
 
 @media (max-width: 560px) {
   .speech-title {
-    display: flex;
-    flex-wrap: nowrap;
-    white-space: nowrap;
-    font-size: clamp(1.85rem, 9vw, 3.2rem);
     line-height: 1.08;
     letter-spacing: -0.02em;
   }
@@ -735,7 +732,7 @@ body {
 }
 
 .link-list a {
-  color: var(--accent);
+  color: #005a9c;
   font-weight: 700;
   text-decoration: none;
 }
