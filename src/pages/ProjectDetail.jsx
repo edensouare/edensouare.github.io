@@ -127,9 +127,19 @@ export default function ProjectDetail({ isResearch = false }) {
         )}
 
         {entry.slides && (
-          <section className="detail-section icm-slides" aria-label="Team presentation">
-            <h3>Team presentation</h3>
-            <ImageCarousel key={entry.slug} images={entry.slides} title="I Can Manage team presentation" itemLabel="slide" />
+          <section className="detail-section icm-slides" aria-label="I Can Manage project slides">
+            <div className="icm-presentation">
+              <ImageCarousel key={entry.slug} images={entry.slides} title="I Can Manage project slides" itemLabel="slide" />
+              <video
+                className="icm-presentation-video"
+                src="/i-can%20manage%20video.mp4"
+                title="I Can Manage SMS prototype"
+                autoPlay
+                loop
+                muted
+                playsInline
+              />
+            </div>
           </section>
         )}
 
@@ -188,7 +198,7 @@ export default function ProjectDetail({ isResearch = false }) {
                     <img className="approach-arrow" src="/images/ui/down-arrow.png" alt="" aria-hidden="true" />
                   </summary>
                   <div className="approach-accordion-body">
-                    <div>
+                    <div className={a.figure?.layout === 'right' ? 'approach-accordion-content--figure-right' : undefined}>
                       {a.text && <p>{a.text}</p>}
                       {a.comparison && (
                         <div className="care-journeys">
@@ -198,7 +208,7 @@ export default function ProjectDetail({ isResearch = false }) {
                         </div>
                       )}
                       {a.figure && (
-                        <figure className="care-figure">
+                        <figure className={`care-figure${a.figure.layout === 'right' ? ' care-figure--right' : ''}${a.figure.layout === 'caption-right' ? ' care-figure--caption-right' : ''}`}>
                           <img loading="lazy" src={a.figure.src} alt={a.figure.alt} />
                           <figcaption>{a.figure.caption}</figcaption>
                         </figure>

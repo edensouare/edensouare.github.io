@@ -3,7 +3,7 @@ import icmSlides from './icmSlides.json'
 export const projects = [
   {
     slug: 'i-can-manage',
-    slides: icmSlides,
+    slides: icmSlides.slice(9),
     title: 'I Can Manage',
     subtitle: 'Designing SMS support for head and neck cancer care with UT Southwestern',
     year: '2026',
@@ -14,19 +14,26 @@ export const projects = [
     motivation: ['UT Southwestern had an eleven-module slide deck for people newly diagnosed with head and neck cancer. Our team’s goal was to help patients find and use that guidance between visits. We initially set out to redesign the head and neck pages of the patient portal. A patient interview changed where we thought that work should begin.'],
     approach: [
       {
+        heading: 'Stakeholders · UT Southwestern and head and neck cancer patients',
+        list: [
+          'UT Southwestern: Dr. Day represented the clinical team and helped us understand the care information patients needed to access.',
+          'Head and neck cancer patients: interviews surfaced the challenge of navigating information after diagnosis and the need for practical support between visits.',
+        ],
+      },
+      {
         heading: 'Research · What happens before a patient opens the portal?',
         text: 'Dr. Day helped us understand what the care team needed to share. In a patient interview, we heard how much effort it could take after a diagnosis just to open a portal and figure out where to look. We used empathy and journey maps to trace that effort. Even a well-organized page still depended on someone remembering to visit it.',
-        comparison: [['Initial portal concept', 'Remember the portal', 'Find the relevant module', 'Locate the next step'], ['Proposed SMS flow', 'Opt in once', 'Receive a timely prompt', 'Reply in the thread']],
+        comparison: [['Initial portal concept', 'Navigate to the portal', 'Search for the relevant module', 'Locate the next step'], ['Proposed SMS flow', 'Opt in once', 'Freely text questions', 'Receive UTSW approved info, reply for more']],
       },
       {
         heading: 'Ideation · Give patients a way to set the pace',
-        text: 'We reframed the problem around a moment at home. How could someone get one relevant instruction, recognize what it referred to, and decide when to continue? I worked from wireframes to a conversation in which timing and sequence carried much of the information hierarchy. The patient could opt in, read a short passage, and reply NEXT for another step.',
-        figure: { src: '/images/i-can-manage/opt-in.webp', alt: 'Simulated MyChart settings ask the patient to confirm before enabling the assistant.', caption: 'The prototype starts with an explicit choice. Patients decide whether messages can begin.' },
+        text: 'We reframed the problem around a moment at home. How could someone get one relevant instruction, recognize what it referred to, and decide when to continue? I worked from wireframes to a conversation in which timing and sequence carried much of the information hierarchy. The patient could opt in, and get vetted information on-demand.',
+        figure: { src: '/images/i-can-manage/opt-in.webp', alt: 'Simulated MyChart settings ask the patient to confirm before enabling the assistant.', caption: 'The prototype starts with an explicit choice. Patients decide whether messages can begin.', layout: 'right' },
       },
       {
         heading: 'Prototype · Put the action beside the message',
         text: 'I built a browser-based SMS prototype with short passages from the care modules, reference images, and reply options. For example, a visit reminder includes the time and two possible replies. A patient can confirm or start rescheduling while the appointment is still in view.',
-        figure: { src: '/images/i-can-manage/reminder.webp', alt: 'A simulated appointment reminder offers C to confirm and R to reschedule.', caption: 'The reminder names both actions in the message itself, so patients can see what each reply will do.' },
+        figure: { src: '/images/i-can-manage/reminder.webp', alt: 'A simulated appointment reminder offers C to confirm and R to reschedule.', caption: 'The reminder names both actions in the message itself, so patients can see what each reply will do.', layout: 'caption-right' },
       },
       {
         heading: 'Iteration · Recognize when a patient is asking for help',

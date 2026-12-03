@@ -4,7 +4,7 @@ import { projects } from '../content'
 
 const mediaRoot = '/images/card-media/'
 const previews = {
-  'i-can-manage': { still: '/images/i-can-manage/card.webp' },
+  'i-can-manage': { video: '/i-can%20manage%20video.mp4' },
   'nasa-space-explorer': { still: mediaRoot + 'nasa-space-explorer.webp', animation: mediaRoot + 'nasa-space-explorer.gif' },
   'loreal-beauty-advisor': { still: mediaRoot + 'loreal-beauty-advisor.webp', animation: mediaRoot + 'loreal-beauty-advisor.gif' },
   'intel-sustainability': { still: mediaRoot + 'intel-sustainability.webp', animation: mediaRoot + 'intel-sustainability.gif' },
@@ -23,6 +23,13 @@ const previews = {
 function CardPreview({ slug }) {
   const media = previews[slug]
   if (!media) return null
+  if (media.video) {
+    return (
+      <div className={`project-card-media media-${slug}`}>
+        <video className="project-card-video" src={media.video} autoPlay loop muted playsInline aria-hidden="true" />
+      </div>
+    )
+  }
   return (
     <picture className={`project-card-media media-${slug}`}>
       {media.largeStill && <source media="(min-width: 901px)" srcSet={media.largeStill} />}
