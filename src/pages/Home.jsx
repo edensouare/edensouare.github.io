@@ -64,7 +64,7 @@ export default function Home() {
         <article className="about-main">
           <p className="section-label">About</p>
           <h1>Welcome to my corner of the internet </h1>
-          <p><strong>Hello, I'm Eden, a UX/HCI researcher.</strong></p>
+          <p><strong>Hello, I'm Eden, a UX/HCI designer & researcher.</strong></p>
           <p>I design human-centered digital systems that combine my knowledge of UX Research, Human-Computer Interaction, and Machine Learning. My work asks how people think, build trust, and make meaning while interacting with technology.</p>
           <p>I care about thoughtful interfaces, accessible experiences, and research that turns complicated questions into useful, everyday tools.</p>
           <p>Browse the <Link to="/projects">projects</Link> and <Link to="/research">research</Link> pages to see the work showcased on this website.</p>
