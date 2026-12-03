@@ -126,6 +126,13 @@ export default function ProjectDetail({ isResearch = false }) {
           </div>
         )}
 
+        {entry.slides && (
+          <section className="detail-section icm-slides" aria-label="Team presentation">
+            <h3>Team presentation</h3>
+            <ImageCarousel key={entry.slug} images={entry.slides} title="I Can Manage team presentation" itemLabel="slide" />
+          </section>
+        )}
+
         {/* Images grid */}
         {Array.isArray(entry.images) && entry.images.length > 0 && (
           <div className="detail-section">
@@ -183,6 +190,19 @@ export default function ProjectDetail({ isResearch = false }) {
                   <div className="approach-accordion-body">
                     <div>
                       {a.text && <p>{a.text}</p>}
+                      {a.comparison && (
+                        <div className="care-journeys">
+                          {a.comparison.map(([label, ...steps]) => (
+                            <div key={label}><strong>{label}</strong><ol>{steps.map(step => <li key={step}>{step}</li>)}</ol></div>
+                          ))}
+                        </div>
+                      )}
+                      {a.figure && (
+                        <figure className="care-figure">
+                          <img loading="lazy" src={a.figure.src} alt={a.figure.alt} />
+                          <figcaption>{a.figure.caption}</figcaption>
+                        </figure>
+                      )}
                       {Array.isArray(a.list) && (
                         <ul>
                           {a.list.map((item, j) => (

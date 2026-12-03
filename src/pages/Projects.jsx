@@ -4,6 +4,7 @@ import { projects } from '../content'
 
 const mediaRoot = '/images/card-media/'
 const previews = {
+  'i-can-manage': { still: '/images/i-can-manage/card.webp' },
   'nasa-space-explorer': { still: mediaRoot + 'nasa-space-explorer.webp', animation: mediaRoot + 'nasa-space-explorer.gif' },
   'loreal-beauty-advisor': { still: mediaRoot + 'loreal-beauty-advisor.webp', animation: mediaRoot + 'loreal-beauty-advisor.gif' },
   'intel-sustainability': { still: mediaRoot + 'intel-sustainability.webp', animation: mediaRoot + 'intel-sustainability.gif' },

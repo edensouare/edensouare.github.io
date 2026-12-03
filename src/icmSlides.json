@@ -1,0 +1,58 @@
+[
+  {
+    "src": "/presentations/icm-slides/slide-01.webp",
+    "alt": "I Can Manage: Head & Neck Cancer ATCM 4341.001 UT Southwestern 2026"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-02.webp",
+    "alt": "Introduction Head and Neck Cancer is the 7th most common cancer in the world, but there is no complete, usable, and interactive resource center for self managing the diagnosis. Until Now."
+  },
+  {
+    "src": "/presentations/icm-slides/slide-03.webp",
+    "alt": "\"There was just too much information to navigate. Having a friend who was a cancer doctor in another state was the only way we knew to trust what was going on.\" - - Caretaker \"It was a bit frustrating to have to discover all this on my own... Having a health assistant would be very helpful with all the information they throw at you.\" - Patient - Need: There is a lot of information! Patients and caretakers alike need a responsive, well-designed tool to navigate life-saving information. The Need Ryen Esquivel from UTSW Instagram @utswmedcenter"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-04.webp",
+    "alt": "Problems with the Old Difficulty navigating large information sets (clunky/dense PDFs, dense AI chat bots, etc.) Rigid response style, indirect addresses, and overall impersonal/ irrelevant responses Other in-website bots often reply with no response and dense search results"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-05.webp",
+    "alt": "Goals Condense Condense clunky and dense information modules into digestible chunks Direct Create a solution that works for users' immediate needs (now) Impact Be a one-stop shop for quick queries or a guide post for larger questions"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-06.webp",
+    "alt": "Project presentation visual, slide 6"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-07.webp",
+    "alt": "Project presentation visual, slide 7"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-08.webp",
+    "alt": "V 2.0"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-09.webp",
+    "alt": "Patient Feedback Medical breakthrough ● Could use more emphasis on scheduling visits over all the extra information (modules still helpful) ● Modules make a great addition. Patients state they often need quick help remembering certain medical information around taking medicine, etc. ● SMS would be *extremely* useful. Patient cites how he wished he had a message assistant the entire journey."
+  },
+  {
+    "src": "/presentations/icm-slides/slide-10.webp",
+    "alt": "UTSW 'I Can Manage' SMS Health Assistant Not an AI-mockup Info Architecture, conversation logic & Github repo is ready for a software dev team UTSW Approved Medical info and images directly from modules Accessible on- the-go No portals, No websites"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-11.webp",
+    "alt": "UTSW ICM Access vetted health info through text 1"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-12.webp",
+    "alt": "UTSW ICM Send appointment requests & get notified through MyChart 2"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-13.webp",
+    "alt": "UTSW ICM Save useful info to prevent backtracking 4"
+  },
+  {
+    "src": "/presentations/icm-slides/slide-14.webp",
+    "alt": "UTSW ICM Not for medical emergencies"
+  }
+]

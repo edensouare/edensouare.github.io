@@ -1165,3 +1165,16 @@ input[type='range']:focus { outline: none; }
     object-position: 50% 44%;
   }
 }
+
+.care-journeys { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1rem; margin-top: 1rem; }
+.care-journeys > div { border-left: 3px solid currentColor; padding-left: 1rem; }
+.care-journeys ol { padding-left: 1.3rem; }
+.care-figure { margin: 1.25rem 0 0; }
+.care-figure img { display: block; width: auto; max-width: 100%; max-height: 38rem; margin: auto; }
+.care-figure figcaption { margin-top: .75rem; }
+
+.icm-slides .carousel-viewport { display: grid; grid-template-columns: 1fr 1fr; }
+.icm-slides .detail-image { grid-column: 1 / -1; height: auto; }
+.icm-slides .carousel-button { position: static; transform: none; margin: .4rem; }
+.icm-slides .carousel-button-next { justify-self: end; }
+.icm-slides .carousel-controls, .icm-slides .carousel-dots { flex-wrap: wrap; }

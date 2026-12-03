@@ -1,4 +1,44 @@
+import icmSlides from './icmSlides.json'
+
 export const projects = [
+  {
+    slug: 'i-can-manage',
+    slides: icmSlides,
+    title: 'I Can Manage',
+    subtitle: 'Designing SMS support for head and neck cancer care with UT Southwestern',
+    year: '2026',
+    header: 'What if the next step in care could reach a patient in a text message?',
+    tags: ['Patient Experience', 'UX Research', 'Conversation Design', 'Front-End Development'],
+    role: ['UX designer and prototype developer. I helped conduct interviews, worked with my team to map the patient journey, and built the simulated SMS conversation.'],
+    credits: ['Applied Experience Design team, UT Dallas', 'Dr. Day, UT Southwestern stakeholder', 'Professor Kim, faculty advisor'],
+    motivation: ['UT Southwestern had an eleven-module slide deck for people newly diagnosed with head and neck cancer. Our team’s goal was to help patients find and use that guidance between visits. We initially set out to redesign the head and neck pages of the patient portal. A patient interview changed where we thought that work should begin.'],
+    approach: [
+      {
+        heading: 'Research · What happens before a patient opens the portal?',
+        text: 'Dr. Day helped us understand what the care team needed to share. In a patient interview, we heard how much effort it could take after a diagnosis just to open a portal and figure out where to look. We used empathy and journey maps to trace that effort. Even a well-organized page still depended on someone remembering to visit it.',
+        comparison: [['Initial portal concept', 'Remember the portal', 'Find the relevant module', 'Locate the next step'], ['Proposed SMS flow', 'Opt in once', 'Receive a timely prompt', 'Reply in the thread']],
+      },
+      {
+        heading: 'Ideation · Give patients a way to set the pace',
+        text: 'We reframed the problem around a moment at home. How could someone get one relevant instruction, recognize what it referred to, and decide when to continue? I worked from wireframes to a conversation in which timing and sequence carried much of the information hierarchy. The patient could opt in, read a short passage, and reply NEXT for another step.',
+        figure: { src: '/images/i-can-manage/opt-in.webp', alt: 'Simulated MyChart settings ask the patient to confirm before enabling the assistant.', caption: 'The prototype starts with an explicit choice. Patients decide whether messages can begin.' },
+      },
+      {
+        heading: 'Prototype · Put the action beside the message',
+        text: 'I built a browser-based SMS prototype with short passages from the care modules, reference images, and reply options. For example, a visit reminder includes the time and two possible replies. A patient can confirm or start rescheduling while the appointment is still in view.',
+        figure: { src: '/images/i-can-manage/reminder.webp', alt: 'A simulated appointment reminder offers C to confirm and R to reschedule.', caption: 'The reminder names both actions in the message itself, so patients can see what each reply will do.' },
+      },
+      {
+        heading: 'Iteration · Recognize when a patient is asking for help',
+        text: 'While trying different replies, I found that typing “I need help” could surface an unrelated passage from a care module. That exposed a gap in the conversation design. A broad request for help needs a clarifying question before the assistant can choose a module or offer a route to the care team.',
+      },
+      {
+        heading: 'Deliverables and project scope',
+        list: ['With the team, I worked on stakeholder and patient interviews, empathy and journey maps, and wireframes.', 'I developed the interactive SMS prototype, including module prompts, image-supported instructions, and simulated appointment replies.', 'The demo illustrates the proposed experience using fictional care events. Patient usability and clinical outcomes remain open questions.'],
+      },
+    ],
+    links: [{ label: 'Try the simulated SMS conversation', href: 'https://edensouare.github.io/UTSW-I-Can-Manage-SMS-Prototype/' },],
+  },
   {
     slug: 'nasa-space-explorer',
     title: 'NASA Space Explorer',
